@@ -2,6 +2,46 @@
   "about": "What's new, shown once in the island after Pod updates itself (src/whats-new/). Every Windows and Linux release adds its entry here, in the 14 languages: 1 to 4 items, a short title and one line each, an icon from scripts/test-whats-new.py. python3 scripts/test-whats-new.py checks it.",
   "releases": [
     {
+      "version": "0.1.3",
+      "items": [
+        {
+          "icon": "sparkles",
+          "title": {
+            "en": "A small update",
+            "zh-Hans": "小更新",
+            "hi": "एक छोटा अपडेट",
+            "es": "Una pequeña actualización",
+            "ar": "تحديث صغير",
+            "fr": "Une petite mise à jour",
+            "bn": "একটি ছোট আপডেট",
+            "pt-BR": "Uma pequena atualização",
+            "ru": "Небольшое обновление",
+            "id": "Pembaruan kecil",
+            "de": "Ein kleines Update",
+            "tr": "Küçük bir güncelleme",
+            "ko": "작은 업데이트",
+            "ja": "小さな更新"
+          },
+          "detail": {
+            "en": "Pod works just as before. Only the project's guide and pictures changed.",
+            "zh-Hans": "Pod 的使用方式不变，只更新了项目说明和图片。",
+            "hi": "Pod पहले की तरह ही काम करता है। सिर्फ़ प्रोजेक्ट की गाइड और तस्वीरें बदली हैं।",
+            "es": "Pod funciona igual que antes. Solo cambiaron la guía y las imágenes del proyecto.",
+            "ar": "يعمل Pod كما كان. تغيّر دليل المشروع وصوره فقط.",
+            "fr": "Pod fonctionne comme avant. Seuls le guide et les images du projet ont changé.",
+            "bn": "Pod আগের মতোই কাজ করে। শুধু প্রকল্পের নির্দেশিকা ও ছবি বদলেছে।",
+            "pt-BR": "O Pod funciona como antes. Só mudaram o guia e as imagens do projeto.",
+            "ru": "Pod работает как прежде. Изменились только описание и картинки проекта.",
+            "id": "Pod bekerja seperti sebelumnya. Hanya panduan dan gambar proyek yang berubah.",
+            "de": "Pod funktioniert wie bisher. Nur Anleitung und Bilder des Projekts sind neu.",
+            "tr": "Pod eskisi gibi çalışıyor. Yalnızca projenin kılavuzu ve görselleri değişti.",
+            "ko": "Pod는 이전과 똑같이 작동합니다. 프로젝트 안내와 이미지만 바뀌었습니다.",
+            "ja": "Pod の動作はこれまでと同じです。プロジェクトの説明と画像だけを更新しました。"
+          }
+        }
+      ]
+    },
+    {
       "version": "0.1.2",
       "items": [
         {

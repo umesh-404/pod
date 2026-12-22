@@ -2,6 +2,12 @@
 
 Pod's changes, newest first. Pod is a fork of Coucou (Windows and Linux app), version 0.5.8.
 
+## 0.1.3 — 2026-12-22
+
+- The app itself is unchanged since 0.1.2.
+- README: a download link at the top, and file names that no longer name a version.
+- For contributors: `windows/dev/demo.html` shows the island in a browser with made-up reminders, music, meetings and files, for screenshots. The LinkedIn slides made with it are in `linkedin-post/`.
+
 ## 0.1.2 — 2026-11-22
 
 - Linux builds work again: the WebView2 checks and the crash reload are Windows-only, and two tests no longer assume Windows paths.

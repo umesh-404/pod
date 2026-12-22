@@ -68,7 +68,7 @@ function thumb(name: string): string | null {
         return listeners.size;
       case "plugin:event|unlisten": return null;
       case "boot":
-        return { settings, version: "0.1.2", screen: { x: 0, y: 0, width: innerWidth, height: innerHeight, scale: 1 }, cursorPoll: false };
+        return { settings, version: "dev", screen: { x: 0, y: 0, width: innerWidth, height: innerHeight, scale: 1 }, cursorPoll: false };
       case "save_settings": settings = args.settings as Record<string, unknown>; return null;
       case "reminders_list": return reminders;
       case "media_now": return media;
